@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art Artist Identifier</title>
+  <meta name="description" content="Upload any artwork and instantly identify the artist, medium, and painting tools used." />
+
+  <!-- Google Fonts — Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ── Toast container (lives outside pages) ── -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <span class="navbar-logo" aria-hidden="true">🎨</span>
+        Art<span>ID</span>
+      </div>
+
+      <div class="navbar-links">
+        <button class="nav-link" data-page="home"    aria-label="Home">Home</button>
+        <button class="nav-link" data-page="history" aria-label="History">History</button>
+        <button class="nav-link" id="sketchesBtn" aria-label="My sketches">My sketches</button>
+
+        <!-- logged-out state -->
+        <button class="btn btn-primary btn-sm" id="loginBtn" aria-label="Log in or register">
+          Log in
+        </button>
+
+        <!-- logged-in state (hidden until auth) -->
+        <span class="nav-link hidden" id="userLabel" aria-label="Logged in user"></span>
+        <button class="nav-link hidden" id="logoutBtn" aria-label="Log out">Log out</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: HOME
+  ══════════════════════════════════════════ -->
+  <main id="page-home" role="main">
+
+    <section class="hero">
+      <h1>Identify any artwork instantly</h1>
+      <p>
+        Upload a photo of a painting or drawing and our AI will name the artist,
+        detect the medium, and list the tools most likely used.
+      </p>
+    </section>
+
+    <section class="upload-section" aria-label="Artwork upload">
+      <div class="upload-wrapper">
+
+        <!-- Drop zone -->
+        <div class="drop-zone" id="dropZone" role="button" tabindex="0"
+             aria-label="Upload artwork image — drag and drop or click to browse">
+          <input type="file" id="fileInput" accept="image/*" aria-hidden="true" tabindex="-1" />
+          <div class="drop-icon" aria-hidden="true">🖼</div>
+          <h3>Drop your artwork here</h3>
+          <p>or click to browse from your device</p>
+          <p class="drop-hint text-muted">JPG, PNG, WebP — max 10 MB</p>
+        </div>
+
+        <!-- Preview & actions -->
+        <div id="previewContainer" class="preview-container hidden" role="region" aria-label="Image preview">
+          <img id="previewImg" alt="Selected artwork preview" />
+          <div class="upload-actions">
+            <button class="btn btn-primary" id="analyseBtn" disabled aria-label="Analyse artwork">
+              🔍 Analyse artwork
+            </button>
+            <button class="btn btn-ghost btn-sm" id="clearBtn" aria-label="Remove selected image">
+              ✕ Clear
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Feature strip -->
+    <section aria-label="Features" style="padding:0 20px 3rem">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1rem">
+
+          <div class="card" style="text-align:center">
+            <div style="font-size:2rem;margin-bottom:.5rem" aria-hidden="true">🎭</div>
+            <h3>Any artist</h3>
+            <p class="mt-1">AI recognises famous works by thousands of artists, and the library lists 185+ of them.</p>
+          </div>
+
+          <div class="card" style="text-align:center">
+            <div style="font-size:2rem;margin-bottom:.5rem" aria-hidden="true">🖌</div>
+            <h3>10 Mediums</h3>
+            <p class="mt-1">Oil paint, watercolor, charcoal, digital, and more — with likely tools listed.</p>
+          </div>
+
+          <div class="card" style="text-align:center">
+            <div style="font-size:2rem;margin-bottom:.5rem" aria-hidden="true">🏛</div>
+            <h3>Your sketches</h3>
+            <p class="mt-1">Upload your own drawings once and get recognised as the artist.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: RESULTS
+  ══════════════════════════════════════════ -->
+  <main id="page-results" class="hidden" role="main" aria-label="Prediction results">
+    <div class="container">
+      <div class="results-header">
+        <h2>Results</h2>
+        <div style="display:flex;gap:.5rem">
+          <button class="btn btn-ghost btn-sm" onclick="navigate('home')" aria-label="Analyse another artwork">
+            ← New analysis
+          </button>
+          <button class="btn btn-ghost btn-sm" onclick="navigate('history')" aria-label="View history"
+                  id="viewHistoryBtn">
+            📋 History
+          </button>
+        </div>
+      </div>
+
+      <!-- Populated by renderResults() -->
+      <div id="resultsContent" role="region" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: HISTORY
+  ══════════════════════════════════════════ -->
+  <main id="page-history" class="hidden" role="main" aria-label="Prediction history">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem">
+        <h2>Your history</h2>
+      </div>
+      <p class="text-muted">All artworks you've analysed while logged in.</p>
+
+      <!-- Populated by renderHistoryPage() -->
+      <div id="historyContent" role="region" aria-live="polite"></div>
+
+      <!-- Pagination -->
+      <nav id="historyPaginator" class="pagination" aria-label="History pagination"></nav>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <p>Art Artist Identifier</p>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script src="/sketches.js"></script>
+</body>
+</html>

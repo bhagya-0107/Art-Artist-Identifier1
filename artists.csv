@@ -1,0 +1,186 @@
+name,nationality,period
+Leonardo da Vinci,Italian,Renaissance
+Michelangelo,Italian,Renaissance
+Raphael,Italian,Renaissance
+Sandro Botticelli,Italian,Renaissance
+Titian,Italian,Renaissance
+Albrecht Dürer,German,Renaissance
+Jan van Eyck,Flemish,Renaissance
+Hieronymus Bosch,Dutch,Renaissance
+Pieter Bruegel the Elder,Flemish,Renaissance
+Caravaggio,Italian,Baroque
+Rembrandt,Dutch,Baroque
+Johannes Vermeer,Dutch,Baroque
+Peter Paul Rubens,Flemish,Baroque
+Diego Velázquez,Spanish,Baroque
+Artemisia Gentileschi,Italian,Baroque
+Frans Hals,Dutch,Baroque
+Nicolas Poussin,French,Baroque
+El Greco,Spanish,Mannerism
+Francisco Goya,Spanish,Romanticism
+J. M. W. Turner,British,Romanticism
+John Constable,British,Romanticism
+Caspar David Friedrich,German,Romanticism
+Eugène Delacroix,French,Romanticism
+Théodore Géricault,French,Romanticism
+Jean-Auguste-Dominique Ingres,French,Neoclassicism
+Jacques-Louis David,French,Neoclassicism
+Gustave Courbet,French,Realism
+Jean-François Millet,French,Realism
+Édouard Manet,French,Impressionism
+Claude Monet,French,Impressionism
+Pierre-Auguste Renoir,French,Impressionism
+Edgar Degas,French,Impressionism
+Camille Pissarro,French,Impressionism
+Alfred Sisley,British-French,Impressionism
+Berthe Morisot,French,Impressionism
+Mary Cassatt,American,Impressionism
+Paul Cézanne,French,Post-Impressionism
+Vincent van Gogh,Dutch,Post-Impressionism
+Paul Gauguin,French,Post-Impressionism
+Georges Seurat,French,Post-Impressionism
+Henri de Toulouse-Lautrec,French,Post-Impressionism
+Paul Signac,French,Post-Impressionism
+Henri Rousseau,French,Post-Impressionism
+Gustav Klimt,Austrian,Art Nouveau
+Egon Schiele,Austrian,Expressionism
+Alphonse Mucha,Czech,Art Nouveau
+Edvard Munch,Norwegian,Expressionism
+Wassily Kandinsky,Russian,Abstract Art
+Paul Klee,Swiss-German,Expressionism
+Franz Marc,German,Expressionism
+Ernst Ludwig Kirchner,German,Expressionism
+Henri Matisse,French,Fauvism
+André Derain,French,Fauvism
+Pablo Picasso,Spanish,Cubism
+Georges Braque,French,Cubism
+Juan Gris,Spanish,Cubism
+Fernand Léger,French,Cubism
+Marc Chagall,Russian-French,Modernism
+Amedeo Modigliani,Italian,Modernism
+Joan Miró,Spanish,Surrealism
+Salvador Dalí,Spanish,Surrealism
+René Magritte,Belgian,Surrealism
+Max Ernst,German,Surrealism
+Frida Kahlo,Mexican,Surrealism
+Giorgio de Chirico,Italian,Metaphysical Art
+Piet Mondrian,Dutch,De Stijl
+Kazimir Malevich,Russian,Suprematism
+Marcel Duchamp,French-American,Dada
+Jackson Pollock,American,Abstract Expressionism
+Mark Rothko,American,Abstract Expressionism
+Willem de Kooning,Dutch-American,Abstract Expressionism
+Franz Kline,American,Abstract Expressionism
+Helen Frankenthaler,American,Abstract Expressionism
+Andy Warhol,American,Pop Art
+Roy Lichtenstein,American,Pop Art
+Jasper Johns,American,Pop Art
+Robert Rauschenberg,American,Pop Art
+David Hockney,British,Pop Art
+Jean-Michel Basquiat,American,Neo-Expressionism
+Keith Haring,American,Pop Art
+Edward Hopper,American,Realism
+Georgia O'Keeffe,American,American Modernism
+Norman Rockwell,American,Illustration
+Grant Wood,American,Regionalism
+Winslow Homer,American,Realism
+John Singer Sargent,American,Realism
+James McNeill Whistler,American,Tonalism
+Lucian Freud,British,Realism
+Francis Bacon,Irish-British,Figurative Expressionism
+Gerhard Richter,German,Contemporary
+Yayoi Kusama,Japanese,Contemporary
+Banksy,British,Street Art
+Katsushika Hokusai,Japanese,Ukiyo-e
+Utagawa Hiroshige,Japanese,Ukiyo-e
+Qi Baishi,Chinese,Modern Chinese Painting
+Zhang Daqian,Chinese,Modern Chinese Painting
+M. F. Husain,Indian,Modern Indian Art
+Raja Ravi Varma,Indian,Academic Realism
+Amrita Sher-Gil,Indian-Hungarian,Modern Indian Art
+Abanindranath Tagore,Indian,Bengal School
+Nandalal Bose,Indian,Bengal School
+Jamini Roy,Indian,Modern Indian Art
+S. H. Raza,Indian,Modern Indian Art
+F. N. Souza,Indian,Modern Indian Art
+Tyeb Mehta,Indian,Modern Indian Art
+Jehangir Sabavala,Indian,Modern Indian Art
+Anish Kapoor,British-Indian,Contemporary
+Giotto,Italian,Proto-Renaissance
+Fra Angelico,Italian,Early Renaissance
+Piero della Francesca,Italian,Early Renaissance
+Giovanni Bellini,Italian,Renaissance
+Tintoretto,Italian,Renaissance
+Paolo Veronese,Italian,Renaissance
+Hans Holbein the Younger,German,Renaissance
+Lucas Cranach the Elder,German,Renaissance
+Giovanni Battista Tiepolo,Italian,Rococo
+Canaletto,Italian,Rococo
+Jean-Antoine Watteau,French,Rococo
+François Boucher,French,Rococo
+Jean-Honoré Fragonard,French,Rococo
+Thomas Gainsborough,British,Rococo
+William Blake,British,Romanticism
+Honoré Daumier,French,Realism
+Camille Corot,French,Barbizon School
+Gustave Caillebotte,French,Impressionism
+Pierre Bonnard,French,Les Nabis
+Édouard Vuillard,French,Les Nabis
+Odilon Redon,French,Symbolism
+Gustave Moreau,French,Symbolism
+Arnold Böcklin,Swiss,Symbolism
+Ilya Repin,Russian,Realism
+Ivan Aivazovsky,Russian,Romanticism
+Isaac Levitan,Russian,Realism
+Joaquín Sorolla,Spanish,Impressionism
+Anders Zorn,Swedish,Impressionism
+Vilhelm Hammershøi,Danish,Symbolism
+Akseli Gallen-Kallela,Finnish,Symbolism
+Thomas Eakins,American,Realism
+Thomas Cole,British-American,Hudson River School
+Frederic Edwin Church,American,Hudson River School
+Albert Bierstadt,German-American,Hudson River School
+Paul Nash,British,Modernism
+L. S. Lowry,British,Modern British Art
+Diego Rivera,Mexican,Muralism
+José Clemente Orozco,Mexican,Muralism
+David Alfaro Siqueiros,Mexican,Muralism
+Rufino Tamayo,Mexican,Modernism
+Fernando Botero,Colombian,Contemporary
+Tarsila do Amaral,Brazilian,Modernism
+Wifredo Lam,Cuban,Surrealism
+Remedios Varo,Spanish-Mexican,Surrealism
+Leonora Carrington,British-Mexican,Surrealism
+Yves Tanguy,French,Surrealism
+Paul Delvaux,Belgian,Surrealism
+Zao Wou-Ki,Chinese-French,Abstract Art
+Joan Mitchell,American,Abstract Expressionism
+Barnett Newman,American,Color Field
+Clyfford Still,American,Abstract Expressionism
+Cy Twombly,American,Abstract Art
+Agnes Martin,American,Minimalism
+Ellsworth Kelly,American,Minimalism
+Frank Stella,American,Minimalism
+Bridget Riley,British,Op Art
+Victor Vasarely,Hungarian-French,Op Art
+Jenny Saville,British,Contemporary
+Kehinde Wiley,American,Contemporary
+Takashi Murakami,Japanese,Superflat
+Yoshitomo Nara,Japanese,Neo-Pop
+Yue Minjun,Chinese,Cynical Realism
+Shepard Fairey,American,Street Art
+Rabindranath Tagore,Indian,Modern Indian Art
+Gaganendranath Tagore,Indian,Bengal School
+K. K. Hebbar,Indian,Modern Indian Art
+Ram Kumar,Indian,Modern Indian Art
+Krishen Khanna,Indian,Modern Indian Art
+Bhupen Khakhar,Indian,Modern Indian Art
+Jogen Chowdhury,Indian,Contemporary
+Anjolie Ela Menon,Indian,Contemporary
+Gulammohammed Sheikh,Indian,Contemporary
+Subodh Gupta,Indian,Contemporary
+Atul Dodiya,Indian,Contemporary
+Basawan,Indian,Mughal Miniature
+Mansur,Indian,Mughal Miniature
+Nainsukh,Indian,Pahari Painting
+Bhagyashri Pingale,,Contemporary

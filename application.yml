@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: art-artist-identifier
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/artid_v2?sslmode=disable}
+    username: ${DB_USERNAME:artid_user}
+    password: ${DB_PASSWORD:root}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  # To send real password-reset emails, add spring.mail.host / port / username / password here.
+  # Without them the reset link is printed in the server console.
+
+server:
+  port: 8080
+
+app:
+  jwt-secret: ${JWT_SECRET:change-this-to-a-long-random-secret-of-at-least-32-bytes}
+  upload-dir: ${UPLOAD_DIR:uploads}
+  base-url: ${BASE_URL:http://localhost:8080}
+
+anthropic:
+  api-key: ${ANTHROPIC_API_KEY:}
+  model: claude-sonnet-5-5
